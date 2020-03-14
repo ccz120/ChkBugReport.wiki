@@ -1,1 +1,1 @@
-Welcome to the ChkBugReport wiki!
+[https://github.com/sonyxperiadev/ChkBugReport/wiki](https://github.com/sonyxperiadev/ChkBugReport/wiki)
